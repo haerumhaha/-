@@ -164,7 +164,7 @@ if "current_q" not in st.session_state:
 if "user_answers" not in st.session_state:
     st.session_state.user_answers = ["A"] * 20
 
-st.markdown('<div class="mbti-header"><h2>🎓 대학생활 성향 유형 테스트</h2><p>나의 대학생활 스타일을 MBTI 검사처럼 확인해보세요!</p></div>', unsafe_allow_html=True)
+st.markdown('<div class="mbti-header"><h2>🎓 대학생활 성향 유형 테스트</h2></div>', unsafe_allow_html=True)
 
 total_q = len(app.dataset["questions"])
 current_idx = st.session_state.current_q
